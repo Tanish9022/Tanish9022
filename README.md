@@ -127,9 +127,8 @@ Building autonomous AI systems capable of planning, reasoning, and executing com
 ## 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Tanish9022&theme=tokyonight&no-frame=true&margin-w=15"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=Tanish9022&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" alt="GitHub Trophies"/>
 </p>
-
 ---
 
 ## 🤝 Let's Connect
