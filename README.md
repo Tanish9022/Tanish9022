@@ -134,12 +134,25 @@ Building autonomous AI systems capable of planning, reasoning, and executing com
 
 ## 🤝 Let's Connect
 
-* 💼 LinkedIn
-* 🌐 Portfolio
-* 📧 Email
-* 🐙 GitHub
+<p align="center">
 
-(Add your links here.)
+<a href="https://github.com/Tanish9022">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://www.linkedin.com/in/tanish-dhende-074aa4377">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="mailto:tanishdhende24@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<a href="https://github.com/Tanish9022">
+  <img src="https://img.shields.io/badge/Follow%20Me-100000?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</p>
 
 ---
 
