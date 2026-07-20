@@ -120,16 +120,11 @@ Building autonomous AI systems capable of planning, reasoning, and executing com
 
 > Add GitHub Readme Stats after creating this repository.
 
-```
-https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight
-```
+```## 🏆 GitHub Trophies
 
-```
-https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight
-```
-
-```
-https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Tanish9022&theme=tokyonight&no-frame=true&margin-w=15"/>
+</p>
 ```
 
 Replace **YOUR_USERNAME** with your GitHub username.
