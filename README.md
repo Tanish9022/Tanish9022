@@ -92,11 +92,6 @@ An AI-powered educational platform that helps people develop critical thinking a
 
 An intelligent timetable generation and management platform for educational institutions using optimization algorithms and AI.
 
----
-
-### 🌾 FarmConnect
-
-Connecting farmers with technology through AI-powered agricultural solutions.
 
 ---
 
@@ -118,16 +113,22 @@ Building autonomous AI systems capable of planning, reasoning, and executing com
 
 ## 📈 GitHub Stats
 
-> Add GitHub Readme Stats after creating this repository.
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Tanish9022&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tanish9022&layout=compact&theme=tokyonight&hide_border=true"/>
+</p>
 
-```## 🏆 GitHub Trophies
+<p align="center">
+  <img height="180em" src="https://streak-stats.demolab.com?user=Tanish9022&theme=tokyonight&hide_border=true"/>
+</p>
+
+---
+
+## 🏆 GitHub Trophies
 
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=Tanish9022&theme=tokyonight&no-frame=true&margin-w=15"/>
 </p>
-```
-
-Replace **YOUR_USERNAME** with your GitHub username.
 
 ---
 
