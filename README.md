@@ -1,236 +1,176 @@
-# 👋 Hi, I'm Tanish Dhende
+<h1 align="center">Hey, I'm Tanish Dhende 👋</h1>
 
-### AI Engineer | B.Sc. Computer Science | Building Production AI Systems
+<h3 align="center">Applied AI Engineer | Generative AI | RAG | AI Agents | Backend Development</h3>
 
-I'm a third-year **B.Sc. Computer Science student** focused on building practical AI systems using **LLMs, RAG, multi-agent architectures, and backend engineering**.
+<p align="center">
+  Building practical AI-powered applications that solve real-world problems.
+</p>
 
-I enjoy turning complex problems into reliable, deployable software — from AI-powered government services to autonomous data-incident response systems.
+<p align="center">
+  <a href="https://github.com/Tanish9022">
+    <img src="https://img.shields.io/badge/GitHub-Tanish9022-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://www.linkedin.com/in/tanish-dhende-074aa4377/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+  </a>
+  <img src="https://img.shields.io/badge/Location-Pune%2C%20India-orange?style=for-the-badge" />
+</p>
 
 ---
 
-## 🚀 What I Build
+## 🚀 About Me
 
-* 🤖 **RAG & LLM Applications**
-* 🧠 **Multi-Agent AI Systems**
-* ⚡ **FastAPI Backend Systems**
-* 🔎 **Vector Search & Semantic Retrieval**
-* 🔐 **Secure APIs & Authentication**
-* ☁️ **Cloud-Deployed AI Applications**
-* 🔄 **CI/CD & Production Infrastructure**
+I'm a Computer Science undergraduate from Pune, India, interested in building intelligent applications using Generative AI, LLMs and backend technologies.
+
+My primary focus is Applied AI Engineering, particularly:
+
+- Building Retrieval-Augmented Generation (RAG) systems.
+- Developing LLM-powered applications using Gemini and other AI APIs.
+- Exploring AI agents and multi-agent architectures.
+- Designing reliable AI systems with deterministic validation.
+- Developing backend services and full-stack applications.
+
+I enjoy taking ideas from concept to working prototypes and solving engineering challenges along the way.
+
+🎓 TY B.Sc. Computer Science | SPPU  
+💡 Interested in Applied AI & Generative AI Engineering  
+🤝 Open to internships, full-time opportunities and collaborations.
 
 ---
 
 ## 🛠️ Tech Stack
 
-### AI / Machine Learning
+### Programming Languages
+<p>
+<img src="https://skillicons.dev/icons?i=python,java,javascript,typescript,sql" />
+</p>
 
-`RAG` `LLM Integration` `Gemini` `Groq / Llama 3.1` `Prompt Engineering` `Vector Search` `LangGraph` `MCP`
+### AI & Machine Learning
+<p>
+<img src="https://img.shields.io/badge/Generative%20AI-412991?style=for-the-badge" />
+<img src="https://img.shields.io/badge/RAG-FF6F00?style=for-the-badge" />
+<img src="https://img.shields.io/badge/LLM%20Applications-2563EB?style=for-the-badge" />
+<img src="https://img.shields.io/badge/AI%20Agents-7C3AED?style=for-the-badge" />
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
+<img src="https://img.shields.io/badge/ChromaDB-FF6F00?style=for-the-badge" />
+</p>
 
-### Backend
+### Backend & Web Development
+<p>
+<img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,express,react,nextjs,tailwind,spring,postgres,mongodb" />
+</p>
 
-`Python` `FastAPI` `Flask` `REST APIs` `JWT` `OAuth2` `Celery` `Redis` `Pytest`
-
-### Frontend
-
-`JavaScript` `Next.js` `React` `Tailwind CSS` `HTML`
-
-### Databases
-
-`PostgreSQL` `SQLite` `SQL`
-
-### Cloud & DevOps
-
-`AWS EC2` `AWS S3` `AWS RDS` `AWS Cognito` `Docker` `GitHub Actions` `Vercel` `Render`
-
-### Tools
-
-`Git` `GitHub`
-
----
-
-# 🔥 Featured Projects
-
-## 🏛️ Seva AI — AI for Bharat
-
-**FastAPI · AWS · Vector Search · Tailwind CSS**
-
-An AI-powered welfare-scheme assistant designed to provide citizens with answers grounded strictly in official government documents.
-
-### Highlights
-
-* Built a **FastAPI document-ingestion and vector-search backend**
-* Grounded responses in official welfare-scheme documents
-* Implemented **AWS Cognito JWT authentication**
-* Added RS256 signature verification and cached JWKS validation
-* Load-tested the system across English and Hindi queries
-* Achieved **1.9s median latency** with a **100% success rate** across the benchmark
-* **AWS AI for Bharat Hackathon — Prototyping Finalist**
-
-🔗 [View Repository](https://github.com/Tanish9022/Seva-ai-Govtech)
+### Tools & Platforms
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,aws,docker,postman,vercel,figma" />
+</p>
 
 ---
 
-## 🎓 EduAI Assist
+## 💻 Featured Projects
 
-**FastAPI · PostgreSQL · Next.js · Groq · Llama 3.1 · Google Gemini**
+### 1. ClaimClarity
+**AI-powered EPFO claim reconciliation system**
 
-A RAG-based college admissions chatbot that answers questions using institution-specific admission documents.
+- Uses Gemini for evidence extraction.
+- Implements deterministic, multi-factor claim reconciliation.
+- Handles contradictory and incomplete evidence.
+- Includes automated testing and multiple claim scenarios.
 
-### Highlights
+Tech: Python | Gemini | AI Engineering | Backend Development
 
-* Built a complete **RAG pipeline**
-* Integrated Groq/Llama 3.1 and Google Gemini
-* PostgreSQL-backed document and application architecture
-* JWT authentication with expiring access tokens
-* Bcrypt password hashing
-* Global API rate limiting
-* Abuse prevention for notification delivery
-* Benchmarked at **2.3s median / 4.9s p95 latency**
-* Achieved **10/10 successful test queries**
+### 2. Seva AI
+**AI-powered government welfare scheme discovery platform**
 
----
+- Helps users discover relevant government welfare schemes.
+- Uses RAG to retrieve information from official documents.
+- Focuses on eligibility checks and document requirements.
 
-## 📅 Smart Timetable OS
+Tech: Python | FastAPI | Gemini | ChromaDB | Next.js
 
-**GitHub Actions · Docker · Render · OR-Tools**
+### 3. ProofGate
+**AI-powered brand governance review system**
 
-A constraint-based timetable generation system designed to automatically generate college timetables.
+- Uses AI to review brand-related content.
+- Includes source-version validation and revalidation.
+- Combines AI capabilities with backend validation.
 
-### Highlights
+Tech: Next.js | FastAPI | PostgreSQL | Gemini
 
-* JWT authentication with access/refresh tokens
-* Role-based authorization
-* Google OAuth2 SSO
-* Celery + Redis asynchronous timetable generation
-* OR-Tools CP-SAT scheduling engine
-* Automated GitHub Actions CI/CD
-* Dockerized backend
-* Automatic deployment to Render
-* Successfully load-tested with a **3,000-student dataset**
-* Generated a complete timetable in **under 60 seconds**
+### 4. PolicyShield
+**AI-powered payment security and validation system**
 
----
+- Explores secure AI-assisted payment workflows.
+- Uses deterministic validation before payment execution.
+- Focuses on preventing unsafe AI-triggered transactions.
 
-## 🛡️ DataGuardian AI
+Tech: Python | Gemini | PostgreSQL | SQLite
 
-**FastAPI · LangGraph · Gemini API · React · Next.js · SQLite**
+### 5. CALIBRA
+**Engineering compliance evaluation system**
 
-A multi-agent AI system for investigating and responding to data incidents.
+- Evaluates weighing instrument compliance.
+- Implements precision-focused calculations.
+- Produces PASS, FAIL and REVIEW outcomes.
 
-### Architecture
-
-```text
-Incident
-   ↓
-Context Retrieval
-   ↓
-Root Cause Analysis
-   ↓
-Blast Radius Detection
-   ↓
-SQL Fix Generation
-   ↓
-Validation
-   ↓
-Remediation
-```
-
-### Highlights
-
-* Multi-agent LangGraph workflow
-* Context retrieval
-* Automated root-cause analysis
-* Blast-radius detection
-* SQL fix generation
-* Deterministic planning
-* Session memory
-* Simulated GitHub, Jira and Slack integrations
-* 14-test asynchronous Pytest suite
-* Destructive SQL rejection
-* State-transition validation
-
-🔗 [View Repository](https://github.com/Tanish9022/DataGuardian)
+Tech: Python | Decimal Arithmetic
 
 ---
 
-# 📊 Engineering Focus
+## 🏆 Achievements
 
-```text
-AI Systems          ████████████████████
-Backend Engineering ███████████████████
-RAG / LLM           ████████████████████
-Cloud / DevOps      ████████████████
-System Design       █████████████████
-Testing             ███████████████
-```
-
-I particularly enjoy working at the intersection of:
-
-**AI × Backend Engineering × Cloud × Automation**
+- 🥇 2nd Place — College-level Smart India Hackathon selection.
+- 🚀 AWS AI for Bharat — Prototyping Finalist with Seva AI.
+- 🏅 ClaimClarity — Build What Moves India Top 250.
+- 🏆 CodeNexus India — Rank 23 with ClaimClarity.
+- 🏆 CodeNexus India 2026 — Top 50 with ProofGate.
 
 ---
 
-# 🏆 Experience & Achievements
+## 📚 Certifications & Learning
 
-### Mentor Lead — SIH Internal Hackathon MVP Bootcamp
-
-* Led a **12-person mentor team**
-* Guided **64 students**
-* Conducted a **10-day technical bootcamp**
-* Helped teams move from initial ideas to working demos
-* Ran daily technical checkpoints
-
-### Hackathons
-
-🏅 **AWS AI for Bharat Hackathon — Prototyping Finalist**
+- Python for Machine Learning — EduPyramids / SINE IIT Bombay SWAYAM Plus (96%).
+- Anthropic AI Fluency.
+- AWS Solutions Architecture.
+- Generative AI & Chatbot Development.
+- BCG Generative AI Data Analytics.
+- Deloitte Technology Virtual Experience.
 
 ---
 
-# 🎓 Education
+## 📊 GitHub Statistics
 
-**B.Sc. Computer Science**
-Marathwada Mitra Mandal College
-Savitribai Phule Pune University
-**2024 – 2027**
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Tanish9022&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tanish9022&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
 
----
-
-# 📜 Certifications
-
-* **AI Fluency: Framework & Foundations** — Anthropic, 2026
-* **Solutions Architecture Job Simulation** — AWS × Forage
-* **GenAI Job Simulation** — BCG X × Forage
-* **RDBMS PostgreSQL Training** — EduPyramids / SINE / IIT Bombay
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Tanish9022&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
 
-# 📈 Currently Learning
+## 🌱 Currently Learning
 
-I'm currently going deeper into:
-
-* Advanced RAG architectures
-* Multi-agent systems
-* LLM orchestration
-* AI agents & MCP
-* Distributed backend systems
-* Cloud architecture
-* Production AI reliability
-* System design
+- Advanced RAG architectures.
+- Agentic AI and multi-agent workflows.
+- Backend engineering with Java and Spring Boot.
+- Production-ready AI application development.
+- Data Structures and Algorithms.
 
 ---
 
-# 🤝 Let's Connect
+## 🤝 Let's Connect
 
-📧 **Email:** [tanishdhende24@gmail.com](mailto:tanishdhende24@gmail.com)
+I'm interested in connecting with developers, AI engineers, founders and teams working on meaningful technology.
 
-💼 **LinkedIn:** [linkedin.com/in/tanish-dhende-074aa4377](https://linkedin.com/in/tanish-dhende-074aa4377)
+<p align="center">
+  <a href="https://github.com/Tanish9022">GitHub</a> •
+  <a href="https://www.linkedin.com/in/tanish-dhende-074aa4377/">LinkedIn</a>
+</p>
 
-🐙 **GitHub:** [github.com/Tanish9022](https://github.com/Tanish9022)
-
----
-
-### 💡 My Philosophy
-
-> **Don't just build AI demos. Build AI systems that actually work.**
-
-⭐ If you find my projects interesting, feel free to explore my repositories.
+<p align="center">
+  <i>Building, learning and improving — one project at a time. 🚀</i>
+</p>
